@@ -7,16 +7,6 @@
 [![ru](https://img.shields.io/badge/lang-ru-green.svg)](https://github.com/QuadDarv1ne/maestro7it_education/blob/main/README.md)
 [![en](https://img.shields.io/badge/lang-en-red.svg)](https://github.com/QuadDarv1ne/maestro7it_education/blob/main/README.md)
 
-<!-- 📊 Статистика репозитория -->
-![Stars](https://img.shields.io/github/stars/QuadDarv1ne/maestro7it_education?style=flat&logo=github&label=Stars&color=yellow)
-![Forks](https://img.shields.io/github/forks/QuadDarv1ne/maestro7it_education?style=flat&logo=github&label=Forks&color=blue)
-![Watchers](https://img.shields.io/github/watchers/QuadDarv1ne/maestro7it_education?style=flat&logo=github&label=Watchers&color=green)
-![Issues](https://img.shields.io/github/issues/QuadDarv1ne/maestro7it_education?style=flat&logo=github&label=Issues&color=red)
-![Last Commit](https://img.shields.io/github/last-commit/QuadDarv1ne/maestro7it_education?style=flat&logo=git&label=Last%20Commit&color=orange)
-![Repo Size](https://img.shields.io/github/repo-size/QuadDarv1ne/maestro7it_education?style=flat&logo=github&label=Size&color=purple)
-![Top Language](https://img.shields.io/github/languages/top/QuadDarv1ne/maestro7it_education?style=flat&logo=github&color=blueviolet)
-![Contributors](https://img.shields.io/github/contributors/QuadDarv1ne/maestro7it_education?style=flat&logo=github&label=Contributors&color=brightgreen)
-
 <!-- 🧰 Языки и технологии -->
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-239120?style=flat&logo=csharp&logoColor=white)
