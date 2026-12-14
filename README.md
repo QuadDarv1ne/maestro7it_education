@@ -4,8 +4,6 @@
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0007--7605--539X-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0007-7605-539X)
 [![License](https://img.shields.io/badge/License-Commercial-important.svg)](LICENCE)
 [![Version](https://img.shields.io/badge/version-3.0-blue.svg)](https://github.com/QuadDarv1ne/maestro7it_education)
-[![ru](https://img.shields.io/badge/lang-ru-green.svg)](https://github.com/QuadDarv1ne/maestro7it_education/blob/main/README.md)
-[![en](https://img.shields.io/badge/lang-en-red.svg)](https://github.com/QuadDarv1ne/maestro7it_education/blob/main/README.md)
 
 <!-- 🧰 Языки и технологии -->
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white)
