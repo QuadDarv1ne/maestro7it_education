@@ -1,11 +1,29 @@
 # Школа программирования Maestro7IT
 
-<!-- 🔖 Бейджи проекта — единый плоский стиль (как в lavender-shades) -->
-[![License: Commercial](https://img.shields.io/badge/License-Commercial-2E8B57.svg)](LICENCE)
-[![Maestro7IT School](https://img.shields.io/badge/Maestro7IT-Programming%20School-1B5E20.svg)](https://school-maestro7it.ru/)
-[![Version](https://img.shields.io/badge/version-3.0-8FBC8F.svg)](https://github.com/QuadDarv1ne/maestro7it_education)
-[![Documentation RU](https://img.shields.io/badge/docs-Russian-2E8B57.svg)](https://github.com/QuadDarv1ne/maestro7it_education/blob/main/README.md)
-[![ORCID](https://img.shields.io/badge/ORCID-0009--0007--7605--539X-8FBC8F.svg?logo=orcid&logoColor=white)](https://orcid.org/0009-0007-7605-539X)
+<!-- 🔖 Основные бейджи -->
+[![License](https://img.shields.io/badge/License-Commercial-important.svg)](LICENCE)
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0007--7605--539X-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0007-7605-539X)
+[![Version](https://img.shields.io/badge/version-3.0-blue.svg)](https://github.com/QuadDarv1ne/maestro7it_education)
+[![Documentation RU](https://img.shields.io/badge/docs-Russian-3B58E7.svg)](https://github.com/QuadDarv1ne/maestro7it_education/blob/main/README.md)
+
+<!-- 🧰 Языки и технологии -->
+![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-239120?style=flat&logo=csharp&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=mysql&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+
+<!-- 📬 Контакты и соцсети -->
+[![Telegram](https://img.shields.io/badge/Telegram-@quadd4rv1n7-26A5E4?style=flat&logo=telegram&logoColor=white)](https://t.me/quadd4rv1n7)
+[![Telegram](https://img.shields.io/badge/Telegram-@dupley__maxim__1999-26A5E4?style=flat&logo=telegram&logoColor=white)](https://t.me/dupley_maxim_1999)
+[![Email](https://img.shields.io/badge/Email-maksimqwe42@mail.ru-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:maksimqwe42@mail.ru)
+[![Website](https://img.shields.io/badge/Website-school--maestro7it.ru-2E8B57?style=flat&logo=googlechrome&logoColor=white)](https://school-maestro7it.ru/)
+
+<!-- 👀 Просмотры профиля -->
+![Visitors](https://komarev.com/ghpvc/?username=QuadDarv1ne&label=Visitors&color=blue&style=flat)
 
 <!-- ![maestro7it](img/logo_maestro7it.jpg) -->
 
