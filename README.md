@@ -65,6 +65,13 @@ Python славится своей простотой и читаемостью,
 
 ![python](img/python.png)
 
+## [📘 Книги и учебные пособия 📚](https://github.com/QuadDarv1ne/maestro7it_education/tree/main/books)
+
+Учебные материалы школы Maestro7IT в форматах PDF и DOCX: теория, пошаговые примеры расчётов, практикум с решениями и Python-реализация.
+
+- **Оценка эффективности инвестиционных проектов** — учебное пособие: ЧДД (NPV), ВНД (IRR), MIRR, индекс доходности, сроки окупаемости, анализ безубыточности, деревья решений, метод Монте-Карло, анализ чувствительности, Python-практикум. ([PDF](books/Оценка_инвестиционных_проектов_Учебное_пособие.pdf) | [DOCX](books/Оценка_инвестиционных_проектов_Учебное_пособие.docx) | [Генератор](books/investments_project/build_textbook.py))
+- **Психологические архетипы** — учебное пособие. ([PDF](books/psychological_archetypes.pdf) | [DOCX](books/psychological_archetypes.docx) | [MD](books/psychological_archetypes.md))
+
 ![dupley_maxim_igorevich](img/DupleyMI.jpg)
 
 ---
